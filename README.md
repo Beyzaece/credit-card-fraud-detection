@@ -71,12 +71,38 @@ Underperformed due to lack of sequential structure in data.
 
 ## 📈 Model Comparison
 
+### Logistic Regression
+Baseline linear model.
+ROC-AUC ≈ 0.957
+![Logistic ROC](images/5.png)
+
+### Tuned Random Forest (Best Model)
+ROC-AUC ≈ 0.976  
+PR-AUC ≈ 0.859
+![Tuned RF ROC](images/3.png)
+
+![Tuned RF PR](images/4.png)
+
+### LSTM Experiment
+Deep learning model tested on tabular data.
+
+ROC-AUC ≈ 0.46  
+PR-AUC ≈ 0.002
+
+![LSTM ROC](images/2.png)
+
+![LSTM Training Metrics](images/1.png)
+
 | Model               | ROC-AUC | PR-AUC | Fraud Recall |
 |---------------------|---------|--------|--------------|
 | Logistic Regression | 0.957   | -      | ~0.64        |
 | Random Forest       | 0.976   | 0.858  | 0.93         |
 | LSTM                | 0.462   | 0.002  | Not reliable |
 
+## Final Decision
+
+Tuned Random Forest with optimized threshold was selected 
+due to superior discrimination performance and fraud recall.
 ---
 
 ## 🎯 Key Learnings
